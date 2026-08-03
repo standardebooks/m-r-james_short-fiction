@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<package xmlns="http://www.idpf.org/2007/opf" dir="ltr" prefix="se: https://standardebooks.org/vocab/1.0 rdf: http://www.w3.org/1999/02/22-rdf-syntax-ns#" unique-identifier="uid" version="3.0" xml:lang="en-US">
+<package xmlns="http://www.idpf.org/2007/opf" dir="ltr" prefix="rdf: http://www.w3.org/1999/02/22-rdf-syntax-ns#" unique-identifier="uid" version="3.0" xml:lang="en-US">
 	<metadata xmlns:dc="http://purl.org/dc/elements/1.1/">
 		<dc:identifier id="uid">https://standardebooks.org/ebooks/m-r-james/short-fiction</dc:identifier>
 		<dc:date>2021-02-23T19:31:52Z</dc:date>
@@ -43,12 +43,12 @@
 		<meta property="schema:genre">Horror</meta>
 		<meta property="schema:genre">Shorts</meta>
 		<meta property="schema:additionalType">http://schema.org/Collection</meta>
-		<dc:description id="description">A collection of ghost stories written by M. R. James.</dc:description>
-		<meta id="long-description" property="se:long-description" refines="#description">
+		<dc:abstract>A collection of ghost stories written by M. R. James.</dc:abstract>
+		<dc:description>
 			&lt;p&gt;&lt;a href="https://standardebooks.org/ebooks/m-r-james"&gt;Montague Rhodes James&lt;/a&gt; was a respected scholar of medieval manuscripts and early biblical history, but he is best remembered today as a writer of ghost stories. His work has been much esteemed by later writers of horror, from &lt;a href="https://standardebooks.org/ebooks/h-p-lovecraft"&gt;H. P. Lovecraft&lt;/a&gt; to Stephen King.&lt;/p&gt;
 			&lt;p&gt;The stereotypical Jamesian ghost story involves a scholar or gentleman in a European village who, through his own curiosity, greed, or simple bad luck, has a horrifying supernatural encounter. For example, in “ ‘Oh, Whistle, and I’ll Come to You, My Lad,’ ” a professor finds himself haunted by a mysterious figure after blowing a whistle found in the ruins of a Templar church, and in “Count Magnus,” a writer’s interest in a mysterious and cruel figure leads to horrific consequences. Other stories have the scholar as an antagonist, like “Lost Hearts” and “Casting the Runes,” where study of supernatural rites gives way to practice. James’ stories find their horror in their atmosphere and mood, and strike a balance in their supernatural elements, being neither overly descriptive nor overly vague.&lt;/p&gt;
 			&lt;p&gt;This collection includes all the stories from his collections &lt;i&gt;Ghost Stories of an Antiquary&lt;/i&gt;, &lt;i&gt;More Ghost Stories&lt;/i&gt;, &lt;i&gt;A Thin Ghost and Others&lt;/i&gt;, and &lt;i&gt;A Warning to the Curious and Other Ghost Stories&lt;/i&gt;.&lt;/p&gt;
-		</meta>
+		</dc:description>
 		<dc:language>en-GB</dc:language>
 		<!-- Ghost Stories of An Antiquary -->
 		<dc:source>https://www.gutenberg.org/ebooks/8486</dc:source>
