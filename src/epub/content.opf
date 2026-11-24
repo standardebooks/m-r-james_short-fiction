@@ -73,7 +73,7 @@
 		<dc:source>https://www.fadedpage.com/showbook.php?pid=20130330</dc:source>
 		<!-- An Evening's Entertainment -->
 		<dc:source>https://www.fadedpage.com/showbook.php?pid=20130331</dc:source>
-		<meta property="schema:wordCount">160487</meta>
+		<meta property="schema:wordCount">160484</meta>
 		<meta property="schema:educationalLevel">76.56</meta>
 		<link href="https://en.wikipedia.org/wiki/M._R._James" rel="schema:sameAs"/>
 		<meta id="vcs-repository" property="schema:workExample">schema:workExample</meta>
